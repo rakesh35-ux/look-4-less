@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#090b12" />
+  <title>Look4Less — Find it cheaper. Buy it smarter.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#" id="homeLink" aria-label="Look4Less home">
+      <span class="brand-mark"><span></span><span></span><span></span></span>
+      <span>look<span class="brand-accent">4</span>less</span>
+    </a>
+    <nav class="desktop-nav">
+      <a href="#discover">Discover</a><a href="#how-it-works">How it works</a>
+    </nav>
+    <div class="header-right">
+      <span class="live-dot"></span><span class="header-note">Smarter shopping starts here</span>
+      <button class="icon-button" id="themeHint" aria-label="Site information" title="Look4Less demo"><span>✦</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="homeView">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-line"></span> THE SMARTER WAY TO SHOP</div>
+        <h1>Love the product.<br><span>Not the price.</span></h1>
+        <p class="hero-description">Search once. Compare stores. Find the same product for less — and keep more money in your pocket.</p>
+        <form class="search-bar hero-search" id="heroSearchForm">
+          <span class="search-icon">⌕</span>
+          <input id="heroSearchInput" type="search" placeholder="What are you looking for today?" autocomplete="off" />
+          <button type="submit">Find deals <span>↗</span></button>
+        </form>
+        <div class="search-suggestions"><span>Popular:</span>
+          <button data-query="headphones">Headphones</button><button data-query="smartphone">Smartphones</button><button data-query="laptop">Laptops</button>
+        </div>
+        <div class="hero-proof">
+          <div class="proof-avatars"><i>J</i><i>A</i><i>R</i><i>+</i></div>
+          <div><strong>Shop smarter every day</strong><small>One search. More ways to save.</small></div>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Decorative product price comparison illustration">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="floating-tag tag-top"><span class="tag-spark">✦</span><div><small>PRICE DROP</small><strong>−28%</strong></div></div>
+        <div class="product-stage">
+          <div class="stage-glow"></div>
+          <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30b?w=700&auto=format&fit=crop&q=85" alt="Premium wireless headphones" />
+          <div class="stage-caption"><span>FEATURED FIND</span><strong>Great sound. Better price.</strong></div>
+        </div>
+        <div class="floating-tag tag-bottom"><span class="tag-check">✓</span><div><small>BEST PRICE FOUND</small><strong>₹7,499</strong></div></div>
+        <div class="sparkle sparkle-one">✳</div><div class="sparkle sparkle-two">✦</div>
+      </div>
+    </section>
+
+    <section class="trust-strip">
+      <div><span class="trust-icon">⌕</span><span><strong>One search</strong><small>Across multiple stores</small></span></div>
+      <div><span class="trust-icon">⇄</span><span><strong>Easy comparison</strong><small>Same product, different prices</small></span></div>
+      <div><span class="trust-icon">↘</span><span><strong>Smarter savings</strong><small>Spot the lowest listed price</small></span></div>
+    </section>
+
+    <section class="section" id="discover">
+      <div class="section-heading">
+        <div><div class="eyebrow">YOUR NEXT GREAT FIND</div><h2>Explore popular picks<span>.</span></h2></div>
+        <button class="text-link" id="viewAllButton">View all products <span>→</span></button>
+      </div>
+      <div class="category-row" id="categoryRow">
+        <button class="category-chip active" data-category="all"><span>✧</span> All picks</button>
+        <button class="category-chip" data-category="electronics"><span>⌁</span> Electronics</button>
+        <button class="category-chip" data-category="audio"><span>♫</span> Audio</button>
+        <button class="category-chip" data-category="fashion"><span>◇</span> Fashion</button>
+        <button class="category-chip" data-category="home"><span>⌂</span> Home</button>
+      </div>
+      <div class="product-grid" id="featuredGrid"></div>
+    </section>
+
+    <section class="how-section" id="how-it-works">
+      <div class="how-intro"><div class="eyebrow">LESS SEARCHING. MORE SAVING.</div><h2>A better deal is<br><span>just a search away.</span></h2><p>We make it easier to spot price differences before you buy.</p></div>
+      <div class="steps">
+        <article class="step"><span class="step-number">01</span><div class="step-icon">⌕</div><h3>Search your product</h3><p>Type the name of the product you have in mind.</p></article>
+        <article class="step"><span class="step-number">02</span><div class="step-icon">⇄</div><h3>Compare store prices</h3><p>See available offers for the same product side by side.</p></article>
+        <article class="step"><span class="step-number">03</span><div class="step-icon">↗</div><h3>Choose where to buy</h3><p>Visit the store offering the price that works for you.</p></article>
+      </div>
+    </section>
+
+    <section class="results-view hidden" id="resultsView">
+      <div class="results-topline"><button class="back-button" id="backHome">← Back to discover</button><span class="results-label">LOOK4LESS SEARCH</span></div>
+      <div class="results-heading"><div><div class="eyebrow">THE SEARCH IS ON</div><h1>Results for <span id="searchTermHeading">your search</span></h1><p id="resultsCount">Finding the best listed prices for you.</p></div></div>
+      <form class="search-bar results-search" id="resultsSearchForm"><span class="search-icon">⌕</span><input id="resultsSearchInput" type="search" placeholder="Search another product..." /><button type="submit">Search <span>↗</span></button></form>
+      <div class="results-toolbar"><div class="filter-label"><span class="filter-dot"></span> Compare available offers</div><label class="sort-control">Sort by <select id="sortSelect"><option value="relevance">Recommended</option><option value="low">Price: Low to high</option><option value="high">Price: High to low</option></select></label></div>
+      <div class="results-grid" id="resultsGrid"></div>
+      <div class="empty-state hidden" id="emptyState"><div>⌕</div><h3>No matching products yet</h3><p>Try a different product name or browse our popular picks.</p><button class="primary-button" id="emptyBack">Explore products</button></div>
+    </section>
+  </main>
+
+  <footer class="footer"><a class="brand" href="#"><span class="brand-mark"><span></span><span></span><span></span></span><span>look<span class="brand-accent">4</span>less</span></a><p>Find it cheaper. Buy it smarter.</p><small>© 2025 Look4Less. Demo prices are illustrative and may not reflect live store listings.</small></footer>
+
+  <div class="modal-backdrop hidden" id="compareModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="compare-modal"><button class="modal-close" id="modalClose" aria-label="Close">×</button><div class="modal-product" id="modalProduct"></div><div class="modal-content"><div class="eyebrow">PRICE CHECK</div><h2 id="modalTitle">Compare prices</h2><p class="modal-subtitle">Offers shown below are sample listings for this demo.</p><div id="offerList" class="offer-list"></div></div></div>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
